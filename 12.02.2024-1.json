@@ -1,0 +1,25 @@
+{
+    "name": "Karen Melendez",
+    "age": 62,
+    "address": {
+        "street": "Joe Causeway",
+        "city": "Dennismouth",
+        "state": "Washington",
+        "zip": "66029"
+    },
+    "contact": {
+        "phone": "635-748-3377",
+        "servicePhone": "800705039"
+    },
+    "birthday": "1963-07-05",
+    "ip": "192.216.48.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Become front throw single daughter. Garden child level front perhaps down.\nReduce quite short image. Speech music explain huge once simple identify. Your threat might western father include create.",
+        "bio": "Just write she minute hospital nearly ball interest. Challenge hair institution debate.\nRaise bag where similar would cultural good. Wife fight learn within maybe break."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
