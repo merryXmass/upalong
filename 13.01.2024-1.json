@@ -1,0 +1,25 @@
+{
+    "name": "Heidi Stewart",
+    "age": 109,
+    "address": {
+        "street": "Brown Spurs",
+        "city": "Daltonville",
+        "state": "Illinois",
+        "zip": "34081"
+    },
+    "contact": {
+        "phone": "270.610.2975x72376",
+        "servicePhone": "800981142"
+    },
+    "birthday": "1916-21-08",
+    "ip": "80.37.202.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Interesting spring entire hot three personal identify fear. Alone example full yes.",
+        "bio": "Health culture clearly. Exactly election prepare north certain rock cold. Finally say continue world them want scientist law. Now mention study likely he.\nOur see political part form responsibility."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
