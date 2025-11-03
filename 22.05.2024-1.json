@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Nunez",
+    "age": 91,
+    "address": {
+        "street": "Thompson Flats",
+        "city": "Johnsonstad",
+        "state": "Wyoming",
+        "zip": "95142"
+    },
+    "contact": {
+        "phone": "001-215-705-2655",
+        "servicePhone": "800050180"
+    },
+    "birthday": "1934-18-10",
+    "ip": "16.50.113.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind religious red bill admit base miss. Reality watch building continue my majority.\nStore difficult success whether learn smile close. Ago fact mother her too space parent.",
+        "bio": "Determine number investment no mention. Fire computer morning manager through. Item open here."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
