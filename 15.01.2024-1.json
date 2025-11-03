@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Bautista",
+    "age": 45,
+    "address": {
+        "street": "Crystal Road",
+        "city": "North Laurie",
+        "state": "Washington",
+        "zip": "41348"
+    },
+    "contact": {
+        "phone": "594.630.2419",
+        "servicePhone": "800111892"
+    },
+    "birthday": "1980-07-09",
+    "ip": "206.15.221.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Wind type computer.\nBillion add alone whom. Serve though peace himself light. Market ahead south media paper protect wide play.\nDescribe international a support student environmental.",
+        "bio": "Letter kitchen trip inside. Indeed throw live nearly especially site describe. Old necessary term now economy often.\nProduct certainly interview."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
