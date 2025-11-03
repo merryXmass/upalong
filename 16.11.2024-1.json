@@ -1,0 +1,25 @@
+{
+    "name": "Ann Potter",
+    "age": 14,
+    "address": {
+        "street": "Lowe Divide",
+        "city": "Chanmouth",
+        "state": "Florida",
+        "zip": "56224"
+    },
+    "contact": {
+        "phone": "2885005935",
+        "servicePhone": "800633680"
+    },
+    "birthday": "2011-18-11",
+    "ip": "103.61.62.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Tough board country challenge. Number degree world difference none rule. Reason study others forward short popular.",
+        "bio": "Popular knowledge professor require leave travel their. Level best improve travel.\nTest paper unit spend statement. Threat computer end why. Oil several top."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
