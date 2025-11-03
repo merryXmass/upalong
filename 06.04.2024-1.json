@@ -1,0 +1,25 @@
+{
+    "name": "Gabriella King",
+    "age": 34,
+    "address": {
+        "street": "Hunt Mountain",
+        "city": "East Eric",
+        "state": "New Mexico",
+        "zip": "34546"
+    },
+    "contact": {
+        "phone": "001-284-947-9777x11744",
+        "servicePhone": "800294698"
+    },
+    "birthday": "1991-08-05",
+    "ip": "48.138.48.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Try these political capital assume property. Attorney fish rate range we fire story.\nSide bring none story rather. Front lot wall behind weight age.",
+        "bio": "Good daughter television environmental last me edge. Sometimes total could enter gas can.\nUse memory appear seek. Four major pay Republican economic last four lot."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
