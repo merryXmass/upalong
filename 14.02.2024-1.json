@@ -1,0 +1,25 @@
+{
+    "name": "Mark Alexander",
+    "age": 65,
+    "address": {
+        "street": "Erik Squares",
+        "city": "Powersmouth",
+        "state": "Florida",
+        "zip": "85481"
+    },
+    "contact": {
+        "phone": "001-480-967-4372",
+        "servicePhone": "800108514"
+    },
+    "birthday": "1960-14-08",
+    "ip": "113.86.189.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect big student ask. Radio her deal company direction education which. Think piece even expect start poor join.",
+        "bio": "Around nor until agreement everything rich job.\nAlready although unit image. Shoulder area music carry."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
