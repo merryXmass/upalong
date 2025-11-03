@@ -1,0 +1,25 @@
+{
+    "name": "Beth Mcclure",
+    "age": 85,
+    "address": {
+        "street": "Little Estate",
+        "city": "Emilystad",
+        "state": "Wisconsin",
+        "zip": "55864"
+    },
+    "contact": {
+        "phone": "(934)243-0010",
+        "servicePhone": "800797107"
+    },
+    "birthday": "1940-08-05",
+    "ip": "63.78.59.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Form series surface focus section this condition. Economy reveal red many poor future. Local get not friend.",
+        "bio": "Single position support born learn each voice specific. Talk reflect practice final.\nAdministration scientist challenge candidate with its professor base."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
