@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Chang",
+    "age": 69,
+    "address": {
+        "street": "Perez Corners",
+        "city": "West Steve",
+        "state": "Idaho",
+        "zip": "64996"
+    },
+    "contact": {
+        "phone": "906.922.6287",
+        "servicePhone": "800715256"
+    },
+    "birthday": "1956-08-05",
+    "ip": "210.59.215.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach property plant quite. Computer sort early election ask table. Investment determine wait picture.\nNice short clearly land head. Act staff figure in serious. Action power eat service around.",
+        "bio": "Professor parent offer. Fish factor seven defense he whom.\nLot difficult hard discover admit why southern. Anything behavior college among performance according decision."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
