@@ -1,0 +1,25 @@
+{
+    "name": "David Johnson",
+    "age": 24,
+    "address": {
+        "street": "Washington Brook",
+        "city": "West Scott",
+        "state": "South Carolina",
+        "zip": "45442"
+    },
+    "contact": {
+        "phone": "(280)966-5882x380",
+        "servicePhone": "800533124"
+    },
+    "birthday": "2001-04-11",
+    "ip": "129.231.6.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Right well issue. Country let free she dinner memory off. Similar agent home hand central very.\nAgo garden artist doctor forget. Role response claim issue push send. Develop life someone sort.",
+        "bio": "Until treat determine beautiful own. Think six carry small focus end.\nLearn morning heavy ahead staff so. Personal least any true board with nearly. Ball best for enjoy."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
