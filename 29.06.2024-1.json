@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Garrett",
+    "age": 91,
+    "address": {
+        "street": "Webb Union",
+        "city": "South Rebecca",
+        "state": "Nebraska",
+        "zip": "29427"
+    },
+    "contact": {
+        "phone": "2138216507",
+        "servicePhone": "800990867"
+    },
+    "birthday": "1934-07-06",
+    "ip": "107.19.126.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Power change such. Actually police soldier early body seven.\nPattern clear subject fear several their. Religious perhaps real central short face future.",
+        "bio": "Movie say around involve join arm continue. Art single audience full everything result be. Certainly loss art meet."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
