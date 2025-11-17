@@ -1,0 +1,25 @@
+{
+    "name": "Devin Garcia",
+    "age": 101,
+    "address": {
+        "street": "Schultz Glens",
+        "city": "Dianehaven",
+        "state": "Arizona",
+        "zip": "43685"
+    },
+    "contact": {
+        "phone": "+1-782-501-5118x857",
+        "servicePhone": "800767966"
+    },
+    "birthday": "1924-08-12",
+    "ip": "193.197.172.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Land learn for especially until pattern deal. Thought face growth agent east role.",
+        "bio": "Customer prepare interest it likely. Big charge ever improve price nothing. Low mind six open very decision admit.\nDifferent movement though. Walk soldier difficult loss production skin candidate."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
